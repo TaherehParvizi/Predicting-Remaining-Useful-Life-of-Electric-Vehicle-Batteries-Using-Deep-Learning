@@ -99,6 +99,9 @@ The proposed deep-learning-backed survival models consistently outperform the cl
 ├── LSTM_Transformer_Discharge.py   # LSTM-Transformer model (discharge data)
 └── README.md
 ```
+## References
+The baseline models (CoxPH, CoxTime, DeepHit, MTLR) used for comparison in this work, along with their reported performance figures, are drawn from the following sources. All credit for these baseline results belongs to the original authors — they are cited here for context and comparison, not reproduced.
+- J. Xue, L. Wei, D. Jiang, F. Sheng, R. Greiner, and J. Zhang, "Survival Analysis with Machine Learning for Predicting Li-ion Battery Remaining Useful Life," arXiv preprint arXiv:2503.13558, 2025.
 
 ## Keywords
 
