@@ -149,12 +149,8 @@ plt.yticks(rotation=0)
 plt.savefig('correlation_matrix_charge.png', dpi=300, bbox_inches='tight')
 plt.show()
 
-cols_standardize = d.columns.values.tolist()
 n_exp = 30
-
-if len(cols_standardize) > 4: 
-    cols_standardize.pop(1)
-    cols_standardize.pop(4)
+cols_standardize = x_cols
 
 CI = []
 IBS = []
