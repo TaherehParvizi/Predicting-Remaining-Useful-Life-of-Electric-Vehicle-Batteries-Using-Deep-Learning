@@ -164,12 +164,8 @@ D = D[x_cols + event_col + time_col]
 
 d = D.copy()
 
-cols_standardize = d.columns.values.tolist()
 n_exp = 30
-
-if len(cols_standardize) > 4: 
-    cols_standardize.pop(1)
-    cols_standardize.pop(4)
+cols_standardize = x_cols
 
 CI = []
 IBS = []
