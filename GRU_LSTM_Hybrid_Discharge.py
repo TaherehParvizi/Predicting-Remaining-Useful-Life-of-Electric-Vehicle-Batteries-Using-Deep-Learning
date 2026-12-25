@@ -251,7 +251,7 @@ def run_hybrid_model(model_type='parallel', fusion_method='concat'):
 
     d = D.copy()
 
-n_exp = 30
+n_exp = 30 
 cols_standardize = x_cols
 
     def train_val_test_stratified_split(df, stratify_colname='y', frac_train=0.6, frac_val=0.15, frac_test=0.25, random_state=None):
