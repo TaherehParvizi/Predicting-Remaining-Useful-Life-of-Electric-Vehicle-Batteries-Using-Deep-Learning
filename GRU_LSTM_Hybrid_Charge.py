@@ -251,12 +251,8 @@ def run_hybrid_model(model_type='parallel', fusion_method='concat'):
 
     d = D.copy()
 
-    cols_standardize = d.columns.values.tolist()
-    n_exp = 30
-
-    if len(cols_standardize) > 4: 
-        cols_standardize.pop(1)
-        cols_standardize.pop(4)
+n_exp = 30
+cols_standardize = x_cols
 
     def train_val_test_stratified_split(df, stratify_colname='y', frac_train=0.6, frac_val=0.15, frac_test=0.25, random_state=None):
         if frac_train + frac_val + frac_test != 1.0:
